@@ -33,40 +33,66 @@ My current focus is on building strong practical skills and continuously improvi
 
 ## 🛠️ Tools & Technologies
 
-```text
-Kali Linux       Burp Suite       Nmap
-Metasploit       SQLmap           Wireshark
-Nessus           Greenbone        VMware
-Git & GitHub
+| Category | Technologies |
+|---|---|
+| 🐧 Operating System | Kali Linux |
+| 🌐 Web Security | Burp Suite |
+| 🔎 Network Security | Nmap, Wireshark |
+| 💥 Exploitation | Metasploit, SQLmap |
+| 🔍 Vulnerability Assessment | Nessus, Greenbone |
+| 💻 Virtualization | VMware |
+| 📦 Version Control | Git & GitHub |
 
-📜 Certifications
-🏆 Cisco Ethical Hacker
-🏆 Kali Linux for Ethical Hackers
-🚀 Featured Work
-🔐 Cisco Ethical Hacking
+---
 
-A structured collection of my learning notes and knowledge from the Cisco Ethical Hacker course.
+## 📜 Certifications
 
-Topics Covered:
+- 🏆 **Cisco Ethical Hacker**
+- 🏆 **Kali Linux for Ethical Hackers**
 
-Ethical Hacking • Penetration Testing • Web Security • Wireless Security • Social Engineering • Cloud Security
+---
 
-🔗 View Repository
+## 🚀 Featured Work
 
-📚 Currently Learning
-🔐 Cybersecurity
-🛡️ Ethical Hacking
-🌐 Web Application Security
-🔎 Penetration Testing
-🧠 Data Structures & Algorithms
-🎯 Goals
+### 🔐 Cisco Ethical Hacking
 
-My goal is to develop strong practical skills in cybersecurity and ethical hacking and build real-world security projects that demonstrate my technical abilities.
+A structured collection of my learning notes and knowledge from the **Cisco Ethical Hacker** course.
 
-📫 Connect With Me
+**Topics Covered:**
 
-💼 LinkedIn: Muhammad Rohail
+- 🔐 Ethical Hacking
+- 🎯 Penetration Testing
+- 🌐 Web Security
+- 📡 Wireless Security
+- 🎭 Social Engineering
+- ☁️ Cloud Security
 
-🐙 GitHub: @mrkhan00ff00
+🔗 **[View Repository](https://github.com/mrkhan00ff00/cisco-ethical-hacking)**
 
-⚡ Learn • Build • Secure • Improve
+---
+
+## 📚 Currently Learning
+
+- 🔐 Cybersecurity
+- 🛡️ Ethical Hacking
+- 🌐 Web Application Security
+- 🔎 Penetration Testing
+- 🧠 Data Structures & Algorithms
+
+---
+
+## 🎯 Goals
+
+My goal is to develop strong practical skills in **cybersecurity and ethical hacking** and build real-world security projects that demonstrate my technical abilities.
+
+---
+
+## 📫 Connect With Me
+
+💼 **LinkedIn:** [Muhammad Rohail](https://www.linkedin.com/in/muhammad-rohail-617272378/)
+
+🐙 **GitHub:** [@mrkhan00ff00](https://github.com/mrkhan00ff00)
+
+---
+
+### ⚡ Learn • Build • Secure • Improve
