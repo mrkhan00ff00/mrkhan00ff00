@@ -47,9 +47,8 @@ My current focus is on building strong practical skills and continuously improvi
 
 ## 📜 Certifications
 
-- 🏆 **Cisco Ethical Hacker**
-- 🏆 **Kali Linux for Ethical Hackers**
-
+- 🏆 [Cisco Ethical Hacker](https://www.netacad.com/recognitions/verify/7518de9d-4a12-4330-acb7-53255858852d)
+- 🏆 [Kali Linux for Ethical Hackers](https://ude.my/UC-c38080b5-c075-4502-93f4-3e9050ffb39e)
 ---
 
 ## 🚀 Featured Work
