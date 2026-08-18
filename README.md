@@ -1,16 +1,51 @@
-## Hi there 👋
+Hi, I'm Rohail 👋
 
-<!--
-**mrkhan00ff00/mrkhan00ff00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Software Engineering Student
+🔐 Cybersecurity & Ethical Hacking Enthusiast
 
-Here are some ideas to get you started:
+I am a Software Engineering student interested in cybersecurity, ethical hacking, web security, and penetration testing. I enjoy learning through practical projects, security labs, and hands-on experimentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔐 Cybersecurity Skills
+Ethical Hacking
+Penetration Testing
+Vulnerability Assessment
+Web Application Security
+Wireless Security
+Network Security
+Social Engineering
+Linux & Security Labs
+🛠️ Tools & Technologies
+Kali Linux
+Burp Suite
+Nmap
+Metasploit
+SQLmap
+Nessus
+Wireshark
+Git & GitHub
+VMware
+📜 Certifications
+[Certificate 1 — Udemy Course Kali Linux For Etihical Hackers]
+[Certificate 2 — Cisco Course Etical Hacking]
+🚀 Featured Project
+🔐 Cisco Ethical Hacking
+
+A structured collection of my learning notes and knowledge from the Cisco Ethical Hacker course.
+
+Topics: Ethical Hacking, Penetration Testing, Web Security, Wireless Security, Social Engineering, Cloud Security
+
+📚 Currently Learning
+Cybersecurity
+Ethical Hacking
+Web Application Security
+Penetration Testing
+Data Structures & Algorithms
+🎯 Goals
+
+My goal is to build strong practical skills in cybersecurity and ethical hacking and develop real-world security knowledge through continuous learning and hands-on practice.
+
+📫 Connect With Me
+💼 LinkedIn: www.linkedin.com/in/muhammad-rohail-617272378
+🐙 GitHub: @mrkhan00ff00
+
+Learn. Build. Secure. Improve.
